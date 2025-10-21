@@ -1,4 +1,7 @@
 ## Hi there 👋
+My name is Arthur Costa. I'm a Software Engineering Student at Faculdade Católica de Brasília.
+My objective is to become a Software Developer, and right now I'm in search of a job to start in the area while I study.
+I'm currently learning React.
 
 <!--
 **ArthurCostaSantos/ArthurCostaSantos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
